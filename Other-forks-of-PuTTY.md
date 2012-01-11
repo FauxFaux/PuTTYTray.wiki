@@ -11,6 +11,11 @@ I am currently aware of:
 * Most of the PuTTYTray patches, but with only file store support.
 * This does not merge; they drop support for the registry and just go with files, so winstore.c is a mess.  Everything else is similar, I believe; haven't checked.
 
+## "Jakub Kotrla" PuTTY
+
+* http://jakub.kotrla.net/putty/ , active 2011, PuTTY 0.61
+* Just drops the registry code and replace it with a new winstore.c, again, no merging.
+
 ## iPuTTY
 
 * https://bitbucket.org/daybreaker/iputty/ , active 2012, PuTTY 0.62.
