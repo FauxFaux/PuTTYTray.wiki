@@ -49,3 +49,7 @@ I am currently aware of:
 * http://www.kelley.ca/amd64/ , abandoned since 2007, PuTTY 0.59.
 * Can't find source; diff link 404s.
 * Guessing patches went into core, or anything they did was fixed.  x64 build currently works fine, as far as I'm aware.
+
+# Uninvestigated
+
+* https://sites.google.com/site/macdsite/utilidades/puttytabmanager
