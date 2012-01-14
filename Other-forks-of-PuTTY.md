@@ -1,6 +1,6 @@
 I'd like to merge all the compatible code from as many forks as possible.
 
-I am currently aware of:
+I am currently aware of, in no particular order:
 
 # Might want to steal code from...
 
@@ -20,7 +20,15 @@ I am currently aware of:
 
 * https://bitbucket.org/daybreaker/iputty/ , active 2012, PuTTY 0.62.
 * Some of the smaller PuTTYTray patches, plus IME support, Korean localisation, extra hotkeys, and other cool stuff.
-* Large diff, doesn't quite align with my PuTTYTray tree as I've reordered some lines doing the commit splitting (argh), so hard to merge.  Would at least like to steal the IME support, or maybe get "daybreaker" to move to git(?!).
+* Large diff, doesn't quite align with my PuTTYTray tree as I've reordered some lines doing the commit splitting (argh), so hard to merge.
+* Would like to steal the IME support, but I can't quite work out what advantages it has (at least, on modern Windows?).
+* Should steal some of the extra keybindings, as they seem useful.
+* Spoke to "daybreaker"; he would rather continue as separate projects, and in Mercurial (boo!).  That's cool.  Still need to rearrange my code (possibly using umage's work) to make merging easier both ways.
+
+## umage putty
+
+* http://netvor.sk/~umage/ / https://github.com/FauxFaux/PuTTYTray/tree/diffs/umage , PuTTY 0.60.
+* Cleaned up set of PuTTYTray patches, like mine, with unnecessary whitespace changes removed.  Don't trivially apply to p0.60; haven't worked out why.
 
 ## PuTTY Portable
 
