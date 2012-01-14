@@ -54,3 +54,4 @@ I am currently aware of:
 
 * https://sites.google.com/site/macdsite/utilidades/puttytabmanager
 * http://www.simmonsconsulting.com/2011/07/30/puttytray-redux/
+* http://ryara.net/putty-url/
