@@ -35,6 +35,18 @@ I am currently aware of, in no particular order:
 * http://portableapps.com/apps/internet/putty_portable , active 2012, PuTTY 0.62.
 * No code changes.  Portability is implemented through a launcher which dumps/restores the registry to a file.  Could implement similar functionality?  Not really any point, as it's *horrible*.
 
+## KiTTY
+
+* http://kitty.9bis.com/
+* Huge set of wrapper code; binaries in source dump.  UI tweaks, icon-per-session, automatic command sending, other PuTTYTray patches.
+* https://github.com/FauxFaux/PuTTYTray/commits/kitty
+
+## PuTTY-URL
+
+* http://ryara.net/putty-url/
+* Rewrite of the URL patch in C (woo!), icons and font changes.
+* https://github.com/FauxFaux/PuTTYTray/commits/puttyurl
+
 # Already contain all the code from...
 
 ## dPuTTY
@@ -62,6 +74,4 @@ I am currently aware of, in no particular order:
 
 * https://sites.google.com/site/macdsite/utilidades/puttytabmanager
 * http://www.simmonsconsulting.com/2011/07/30/puttytray-redux/
-* http://ryara.net/putty-url/
 * http://code.google.com/p/superputty/
-* http://kitty.9bis.com/
