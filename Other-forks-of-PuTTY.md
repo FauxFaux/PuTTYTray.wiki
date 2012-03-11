@@ -47,6 +47,13 @@ I am currently aware of, in no particular order:
 * Rewrite of the URL patch in C (woo!), icons and font changes.
 * https://github.com/FauxFaux/PuTTYTray/commits/puttyurl
 
+## adbputty
+
+* https://github.com/sztupy/adbputty/
+* Android Debug Bridge support
+* https://github.com/FauxFaux/PuTTYTray/commits/adb
+* https://github.com/FauxFaux/PuTTYTray/issues/23
+
 # Already contain all the code from...
 
 ## dPuTTY
