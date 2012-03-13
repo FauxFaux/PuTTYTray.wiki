@@ -47,6 +47,11 @@ I am currently aware of, in no particular order:
 * Rewrite of the URL patch in C (woo!), icons and font changes.
 * https://github.com/FauxFaux/PuTTYTray/commits/puttyurl
 
+## boxtty
+* https://github.com/plasticbox/boxtty
+* ???  Unicode font changes
+* https://github.com/FauxFaux/PuTTYTray/commits/boxtty
+
 ## adbputty
 
 * https://github.com/sztupy/adbputty/
