@@ -52,13 +52,6 @@ I am currently aware of, in no particular order:
 * ???  Unicode font changes
 * https://github.com/FauxFaux/PuTTYTray/commits/boxtty
 
-## adbputty
-
-* https://github.com/sztupy/adbputty/
-* Android Debug Bridge support
-* https://github.com/FauxFaux/PuTTYTray/commits/adb
-* https://github.com/FauxFaux/PuTTYTray/issues/23
-
 # Already contain all the code from...
 
 ## dPuTTY
@@ -81,6 +74,14 @@ I am currently aware of, in no particular order:
 * http://www.kelley.ca/amd64/ , abandoned since 2007, PuTTY 0.59.
 * Can't find source; diff link 404s.
 * Guessing patches went into core, or anything they did was fixed.  x64 build currently works fine, as far as I'm aware.
+
+## adbputty
+
+* Merged.
+* https://github.com/sztupy/adbputty/
+* Android Debug Bridge support
+* https://github.com/FauxFaux/PuTTYTray/issues/23
+
 
 # Uninvestigated
 
