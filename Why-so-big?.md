@@ -1,6 +1,6 @@
 # Why is your putty.exe so much bigger than the stock PuTTY?
 
-* Stock: 472kb
+* Stock 0.62 (built with VS2003): 472kb
 * Plain rebuild with VS2010: 516kb (+44kb)
 * Plus some standard optimisations (+ /GL): 530kb (+14kb)
 * Plus some standard safety checks (+ /GS /Gy /dynamicbase /D_CRT_SECURE_CPP_OVERLOAD_SECURE_NAMES): 530kb (+0kb)
