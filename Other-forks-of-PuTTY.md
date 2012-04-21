@@ -88,3 +88,5 @@ I am currently aware of, in no particular order:
 * https://sites.google.com/site/macdsite/utilidades/puttytabmanager
 * http://www.simmonsconsulting.com/2011/07/30/puttytray-redux/
 * http://code.google.com/p/superputty/
+* http://sourceforge.net/projects/extraputty
+* https://code.google.com/p/puttycyg/
