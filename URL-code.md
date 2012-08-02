@@ -4,6 +4,8 @@ A terminal in PuTTY appears to be a two dimensional "array" of utf-16 entities, 
 
 When the terminal contains only entities that fit in one utf-16 "unit" (octet pair) (i.e. code-points under U+10000), there is a one to one mapping of "unit position" to "screen position".  The current URL code depends on this.
 
+PuTTY does not seem to store the state of this "screen" array anywhere, so the URL code makes its own.  There are various places that look like they have this data in them (screen arrays on the term object, the font code (tm), but I haven't been able to extract anything meaningful from them.
+
 This breaks horribly when:
 
 1. There are codepoints above U+10000.
