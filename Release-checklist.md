@@ -1,7 +1,7 @@
 * Calculate `$VERNUM`
 * Create `$VERNUM` folder for putty.exe, pageant.exe, putty.pdb.7z, x64/putty.exe and x64/putty.pdb.7z
- * Build x86: `perl mkfiles & cd windows & build-release $VERNUM`
- * Build x64: `perl mkfiles & cd windows & build-release $VERNUM`
+ * Build x86: `perl mkfiles & cd windows & clean & build-release $VERNUM`
+ * Build x64: `perl mkfiles & cd windows & clean & build-release $VERNUM`
 
 * Test, and check version numbers and file types.
 * `sha256sum p* x64/p* | clip`
