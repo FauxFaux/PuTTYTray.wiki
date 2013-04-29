@@ -11,3 +11,4 @@
 11. Edit.
 12. Run and see the result.
 13. Commit.
+14. Change the whitespace settings so you can see what you're doing.
