@@ -90,3 +90,4 @@ I am currently aware of, in no particular order:
 * http://code.google.com/p/superputty/
 * http://sourceforge.net/projects/extraputty
 * https://code.google.com/p/puttycyg/
+* https://code.google.com/p/futty/
