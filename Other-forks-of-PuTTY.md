@@ -52,8 +52,6 @@ I am currently aware of, in no particular order:
 * ???  Unicode font changes
 * https://github.com/FauxFaux/PuTTYTray/commits/boxtty
 
-# Already contain all the code from...
-
 ## dPuTTY
 
 * https://dev.daybreaker.info/dputty , SVN repo down, guessing abandoned for iPuTTY (same author).
@@ -62,6 +60,13 @@ I am currently aware of, in no particular order:
 
 * ??? , even older version of dPuTTY
 
+## PuTTYTray Redux
+
+* http://www.simmonsconsulting.com/puttytray/
+* A different fork of Barry's PuTTYTray
+* Window position, new font defaults, ...
+* https://gitorious.org/puttytray
+
 # Can't find source for...
 
 ## PuTTYjp
@@ -69,11 +74,13 @@ I am currently aware of, in no particular order:
 * http://hp.vector.co.jp/authors/VA024651/PuTTYkj.html , active 2011, PuTTY 0.62; no source that I can see.
 * Support for [EUC](http://en.wikipedia.org/wiki/Extended_Unix_Code) and [ISO-2022](http://en.wikipedia.org/wiki/ISO-2022), and other East-Asian encodings.
 
-# John's AMD64 PuTTY
+## John's AMD64 PuTTY
 
 * http://www.kelley.ca/amd64/ , abandoned since 2007, PuTTY 0.59.
 * Can't find source; diff link 404s.
 * Guessing patches went into core, or anything they did was fixed.  x64 build currently works fine, as far as I'm aware.
+
+# Merged
 
 ## adbputty
 
@@ -82,12 +89,16 @@ I am currently aware of, in no particular order:
 * Android Debug Bridge support
 * https://github.com/FauxFaux/PuTTYTray/issues/23
 
+# Mostly merged
+
+## FuTTY
+* https://code.google.com/p/futty/
+
+## PuTTYCyg
+* https://code.google.com/p/puttycyg/
+* cygterm integration
 
 # Uninvestigated
-
 * https://sites.google.com/site/macdsite/utilidades/puttytabmanager
-* http://www.simmonsconsulting.com/2011/07/30/puttytray-redux/
 * http://code.google.com/p/superputty/
 * http://sourceforge.net/projects/extraputty
-* https://code.google.com/p/puttycyg/
-* https://code.google.com/p/futty/
