@@ -80,6 +80,11 @@ I am currently aware of, in no particular order:
 * Can't find source; diff link 404s.
 * Guessing patches went into core, or anything they did was fixed.  x64 build currently works fine, as far as I'm aware.
 
+## ExtraPuTTY
+* http://sourceforge.net/projects/extraputty
+* Lots of cool scripting and integration with other apps, apparently
+* Can't tell if it's supposed to be open source or not...
+
 # Merged
 
 ## adbputty
@@ -101,4 +106,3 @@ I am currently aware of, in no particular order:
 # Uninvestigated
 * https://sites.google.com/site/macdsite/utilidades/puttytabmanager
 * http://code.google.com/p/superputty/
-* http://sourceforge.net/projects/extraputty
