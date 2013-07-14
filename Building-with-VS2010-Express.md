@@ -1,7 +1,7 @@
 1. [Download Visual C++ 2010 Express](http://www.microsoft.com/visualstudio/eng/products/visual-studio-2010-express)
 ![VS 2010 Express download page](https://puttytray.goeswhere.com/g/vsexpress/1-expressdownload.png)
 
-2. Install it.
+2. Install it.  All of the default options are fine.  It will tick through quite a few steps.
 ![Visual C++ 2010 installer](https://puttytray.goeswhere.com/g/vsexpress/2-installing.png)
 
 3. Install [Github for Windows](http://windows.github.com/)
