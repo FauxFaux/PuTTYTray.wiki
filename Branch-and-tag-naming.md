@@ -1,9 +1,7 @@
 Branches:
- * **master**: What I believe will constitute the next stable release of PuTTYTray.
+ * **master**: What I believe will constitute the next stable release of PuTTYTray, atop stable PuTTY.
  * **svn**: A `git-svn` mirror of [PuTTY's trunk](svn://svn.tartarus.org/sgt/putty), updated manually.
- * **master-next**: A "direct" rebase of **master** on top of **svn**, which won't compile.  A marker for where to copy new commits on master into next.
  * **next**: Work in progress on top of PuTTY's trunk.  Currently necessary as PuTTY has undergone some post-0.62 destabilisation that breaks everything.
- * **futty**: An (un-reviewed) rebase of FuTTY atop **next**.  Patches will be moving out of here into **next**.
 
 All branches are likely to be rebased, so try and base any work off a tag:
 
