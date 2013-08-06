@@ -8,10 +8,9 @@
 * `git tag -u779BA9B2 $VERNUM`: `$VERNUM, as released`, + hashes.
 * Upload to https://puttytray.goeswhere.com/download/
 * Push the tag
-* Edit version numbers, including in the JS and the symlink, on the website
+* Edit version numbers, including the symlink, on the website
 * Commit the website
 * Push the website
-* Upload to github
 * Update the release checklist
 * Spam!
 
