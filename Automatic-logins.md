@@ -1,7 +1,7 @@
-PuTTYTray can help you log in automatically without having disgusting saved passwords, using standard SSH keys.  This is more secure and standard, better supported by onwards/downstream tools, but a bit of a pain to set up.  Since p0.63-t016, PuTTYTray has tried to help with this:
+PuTTYTray can help you log in automatically without having disgusting saved passwords, using standard SSH keys.  This is more secure and standard, better supported by onwards/downstream tools, but a bit of a pain to set up.  Since `p0.63-t016`, PuTTYTray has tried to help with this:
 
 1. From the PuTTYTray configuration screen, start the Agent.
-2. From the Pageant Key List the appears, click "Add ~/.ssh/id_rsa".  This will pick up the key you use for OpenSSH (i.e. git) if it exists, or will offer to generate you one.  If you already have one, and hence don't get this prompt, you can skip to using the key.
+2. From the Pageant Key List the appears, click `Add ~/.ssh/id_rsa`.  This will pick up the key you use for OpenSSH (i.e. git) if it exists, or will offer to generate you one.  If you already have one, and hence don't get this prompt, you can skip to using the key.
 ![pageant offering to generate a key](https://puttytray.goeswhere.com/g/pageant/pageant-1-start.png)
 3. PuTTYgen will ask you to move the mouse around a bit, then will ask if you want to password protect this key.  If your computer is secure (remains locked/off all the time, and is not shared with others, etc.), the password is less necessary.
 ![pageant prompting for a password](https://puttytray.goeswhere.com/g/pageant/pageant-2-gen.png)
