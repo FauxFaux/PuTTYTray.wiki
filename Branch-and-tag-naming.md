@@ -6,6 +6,7 @@ If there is another point release (p0.62 was a small point release after p0.61) 
 
 Branches:
  * **master**: What I believe will constitute the next stable release of PuTTYTray, atop stable PuTTY.
+ * **master-p0.62**: What master looked like when the p0.62-codeline was abandoned.
  * **svn**: A `git-svn` mirror of [PuTTY's trunk](svn://svn.tartarus.org/sgt/putty), updated manually.
 
 All branches are likely to be rebased, so try and base any work off a tag:
