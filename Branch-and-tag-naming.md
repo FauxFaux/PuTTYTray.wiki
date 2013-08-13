@@ -1,7 +1,12 @@
+Discussion:
+
+For as long as possible, I'd like to try and keep master linear (no rebases).  This broke down in the 0.62 series when there was a massive post-release destabilization commit.  I'll think again if this happens.
+
+If there is another point release (p0.62 was a small point release after p0.61) to deal with new issues, I will try and backport them.  Also, being much more aggressive about backporting "safe" looking fixes from trunk (cherry-picking?), to reduce the divergence for next PuTTY release.
+
 Branches:
  * **master**: What I believe will constitute the next stable release of PuTTYTray, atop stable PuTTY.
  * **svn**: A `git-svn` mirror of [PuTTY's trunk](svn://svn.tartarus.org/sgt/putty), updated manually.
- * **next**: Work in progress on top of PuTTY's trunk.  Currently necessary as PuTTY has undergone some post-0.62 destabilisation that breaks everything.
 
 All branches are likely to be rebased, so try and base any work off a tag:
 
