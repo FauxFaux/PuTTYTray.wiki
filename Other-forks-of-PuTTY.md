@@ -25,6 +25,16 @@ I am currently aware of, in no particular order:
 * Should steal some of the extra keybindings, as they seem useful.
 * Spoke to "daybreaker"; he would rather continue as separate projects, and in Mercurial (boo!).  That's cool.  Still need to rearrange my code (possibly using umage's work) to make merging easier both ways.
 
+## iceiv
+
+* http://ice.hotmint.com/putty/ , active 2013, PuTTY 0.63
+* http://ice.hotmint.com/putty/d2ddw.html even more insane version with directwrtie
+* https://github.com/FauxFaux/PuTTYTray/tree/iceiv-gdi
+* A different attempt at IME (and apparently having replaced a load of the font code, I'm not sure why; fullwidth?)
+* Custom keymappings
+* Cool background transparency patch
+* Some other PuTTYTray or PuTTYTray-style patches
+
 ## umage putty
 
 * http://netvor.sk/~umage/ / https://github.com/FauxFaux/PuTTYTray/tree/diffs/umage , PuTTY 0.60.
