@@ -1,3 +1,5 @@
+# This is outdated.  The VS project files are no-longer shipped, and must be generated, which is quite involved.  If there's interest, then maybe they could be included again.
+
 1. [Download Visual C++ 2010 Express](http://www.microsoft.com/visualstudio/eng/products/visual-studio-2010-express)
 ![VS 2010 Express download page](https://puttytray.goeswhere.com/g/vsexpress/1-expressdownload.png)
 
