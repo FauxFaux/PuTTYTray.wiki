@@ -1,4 +1,6 @@
-# This is outdated.  The VS project files are no-longer shipped, and must be generated, which is quite involved.  If there's interest, then maybe they could be included again.
+# This is outdated.  The VS project files are no-longer shipped, and must be generated, which is quite involved.
+
+## There is a [hard-mode build guide for VS2015](https://github.com/FauxFaux/PuTTYTray/wiki/Building-with-VS2015-Community), which you can use instead.
 
 1. [Download Visual C++ 2010 Express](http://www.microsoft.com/visualstudio/eng/products/visual-studio-2010-express)
 ![VS 2010 Express download page](https://puttytray.goeswhere.com/g/vsexpress/1-expressdownload.png)
