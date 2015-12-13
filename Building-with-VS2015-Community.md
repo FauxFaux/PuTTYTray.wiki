@@ -11,7 +11,11 @@
   2. Right-click "putty" (not "plink") in the Solution Explorer, and choose "Set as startup project".
   3. Press "▶ Local Windows Debugger" (`F5`).
   4. PuTTY should start, although it will lack proper themes.
-6. Alternatively, you can use the command-line build:
+6. You might have to tell Visual Studio it where the 8.1 header files are (because it's rubbish), or it will complain it can't find `winsock2.h`:
+  1. Open the "putty" project properties.
+  2. VC++ directories.
+  3. Add `C:\Program Files (x86)\Windows Kits\8.1\Include\shared` and `C:\Program Files (x86)\Windows Kits\8.1\Include\um` to the "Include Directories".
+7. Alternatively, you can use the command-line build:
   1. Start the "Developer Command Prompt for VS2015", previously known as "Windows SDK X.X Command Prompt", or "Visual Studio (XXX) Command Prompt".
   2. `cd windows`
   3. `build-debug`
