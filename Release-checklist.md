@@ -9,6 +9,7 @@
 * Edit version numbers, including the symlink, on the website
 * Commit the website
 * Push the website
+* Do the release on github
 * Update the release checklist
 * Spam!
 
