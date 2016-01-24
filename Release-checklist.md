@@ -1,5 +1,5 @@
 * Calculate `$VERNUM`
-* Create `$VERNUM` folder for putty.exe, putty.pdb.7z, x64/putty.exe and x64/putty.pdb.7z
+* Create `$VERNUM` folder for putty.exe, putty.pdb.7z
 * Build x86: `perl mkfiles & cd windows & clean & build-release $VERNUM`
 * Test, and check version numbers and file types.
 * `git tag -u779BA9B2 $VERNUM`: `$VERNUM, as released`, + hashes.
