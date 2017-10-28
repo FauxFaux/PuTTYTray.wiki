@@ -1,4 +1,4 @@
-#Usage:
+# Usage:
 
 `putty.exe [--as-putty] standard-putty-options`
 
@@ -6,7 +6,7 @@
 
 `putty.exe --as-agent [--startup] [--confirm] standard-pageant-options`
 
-###Options:
+### Options:
 
 &ensp;&ensp;&ensp;`--as-putty` to start in `putty.exe` mode
 
