@@ -116,3 +116,5 @@ I am currently aware of, in no particular order:
 # Uninvestigated
 * https://sites.google.com/site/macdsite/utilidades/puttytabmanager
 * http://code.google.com/p/superputty/
+* https://sourceforge.net/projects/rutty/
+* http://ttyplus.com/multi-tabbed-putty/
