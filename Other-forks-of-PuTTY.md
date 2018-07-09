@@ -13,12 +13,12 @@ I am currently aware of, in no particular order:
 
 ## "Jakub Kotrla" PuTTY
 
-* http://jakub.kotrla.net/putty/ , active 2011, PuTTY 0.61
+* http://jakub.kotrla.net/putty/ , active 2017, PuTTY 0.70
 * Just drops the registry code and replace it with a new winstore.c, again, no merging.
 
 ## iPuTTY
 
-* https://bitbucket.org/daybreaker/iputty/ , active 2012, PuTTY 0.62.
+* https://github.com/iPuTTY/iPuTTY , active 2018, PuTTY 0.70.
 * Some of the smaller PuTTYTray patches, plus IME support, Korean localisation, extra hotkeys, and other cool stuff.
 * Large diff, doesn't quite align with my PuTTYTray tree as I've reordered some lines doing the commit splitting (argh), so hard to merge.
 * Would like to steal the IME support, but I can't quite work out what advantages it has (at least, on modern Windows?).
@@ -27,8 +27,8 @@ I am currently aware of, in no particular order:
 
 ## iceiv
 
-* http://ice.hotmint.com/putty/ , active 2013, PuTTY 0.63
-* http://ice.hotmint.com/putty/d2ddw.html even more insane version with directwrtie
+* http://ice.hotmint.com/putty/ , active 2018, PuTTY 0.70
+* http://ice.hotmint.com/putty/d2ddw.html even more insane version with directwrite
 * https://github.com/FauxFaux/PuTTYTray/tree/iceiv-gdi
 * A different attempt at IME (and apparently having replaced a load of the font code, I'm not sure why; fullwidth?)
 * Custom keymappings
@@ -42,18 +42,18 @@ I am currently aware of, in no particular order:
 
 ## PuTTY Portable
 
-* http://portableapps.com/apps/internet/putty_portable , active 2012, PuTTY 0.62.
+* http://portableapps.com/apps/internet/putty_portable , active 2017, PuTTY 0.70.
 * No code changes.  Portability is implemented through a launcher which dumps/restores the registry to a file.  Could implement similar functionality?  Not really any point, as it's *horrible*.
 
 ## KiTTY
 
-* http://kitty.9bis.com/
+* http://kitty.9bis.com/ , active 2017, PuTTY 0.70
 * Huge set of wrapper code; binaries in source dump.  UI tweaks, icon-per-session, automatic command sending, other PuTTYTray patches.
 * https://github.com/FauxFaux/PuTTYTray/commits/kitty
 
 ## PuTTY-URL
 
-* http://ryara.net/putty-url/
+* http://ryara.net/putty-url/ , active 2017, PuTTY 0.70
 * Rewrite of the URL patch in C (woo!), icons and font changes.
 * https://github.com/FauxFaux/PuTTYTray/commits/puttyurl
 
@@ -72,7 +72,7 @@ I am currently aware of, in no particular order:
 
 ## PuTTYTray Redux
 
-* http://www.simmonsconsulting.com/puttytray/
+* http://www.simmonsconsulting.com/puttytray/ , active 2013, PuTTY 0.63
 * A different fork of Barry's PuTTYTray
 * Window position, new font defaults, ...
 * https://gitorious.org/puttytray
@@ -81,7 +81,7 @@ I am currently aware of, in no particular order:
 
 ## PuTTYjp
 
-* http://hp.vector.co.jp/authors/VA024651/PuTTYkj.html , active 2011, PuTTY 0.62; no source that I can see.
+* http://hp.vector.co.jp/authors/VA024651/PuTTYkj.html , active 2017, PuTTY 0.70; no source that I can see.
 * Support for [EUC](http://en.wikipedia.org/wiki/Extended_Unix_Code) and [ISO-2022](http://en.wikipedia.org/wiki/ISO-2022), and other East-Asian encodings.
 
 ## John's AMD64 PuTTY
@@ -91,7 +91,7 @@ I am currently aware of, in no particular order:
 * Guessing patches went into core, or anything they did was fixed.  x64 build currently works fine, as far as I'm aware.
 
 ## ExtraPuTTY
-* http://sourceforge.net/projects/extraputty
+* http://sourceforge.net/projects/extraputty , active 2016, PuTTY 0.67
 * Lots of cool scripting and integration with other apps, apparently
 * Can't tell if it's supposed to be open source or not...
 
@@ -100,7 +100,7 @@ I am currently aware of, in no particular order:
 ## adbputty
 
 * Merged.
-* https://github.com/sztupy/adbputty/
+* https://github.com/sztupy/adbputty/ , PuTTY 0.60
 * Android Debug Bridge support
 * https://github.com/FauxFaux/PuTTYTray/issues/23
 
@@ -118,3 +118,4 @@ I am currently aware of, in no particular order:
 * http://code.google.com/p/superputty/
 * https://sourceforge.net/projects/rutty/
 * http://ttyplus.com/multi-tabbed-putty/
+* https://github.com/kiddlu/adbputty/
