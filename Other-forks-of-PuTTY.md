@@ -119,3 +119,4 @@ I am currently aware of, in no particular order:
 * https://sourceforge.net/projects/rutty/
 * http://ttyplus.com/multi-tabbed-putty/
 * https://github.com/kiddlu/adbputty/
+* https://github.com/mRemoteNG/PuTTYNG
